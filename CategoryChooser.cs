@@ -143,6 +143,7 @@ namespace expenses_parser
             { "BOZMOV", Category.FoodBG },
             { "Ciccione", Category.RestaurantBG },
             { "REKORD 2004", Category.FoodBG },
+            { "REKORD-2004", Category.FoodBG },
             { "EBAG.BG", Category.FoodBG },
             { "JE T AIME", Category.RestaurantBG },
             { "DELI KAFE", Category.RestaurantBG },
