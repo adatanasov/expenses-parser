@@ -28,47 +28,6 @@ namespace expenses_parser
             { "Carry Over", Category.ToDelete },
         };
 
-        private Dictionary<string, string> commonMap = new Dictionary<string, string>()
-        {
-            { "Такса", Category.BankTaxBG },
-            { "Т-са Плащ.", Category.BankTaxBG },
-            { "Анатолий", Category.RentBG },
-            { "LIDL", Category.FoodBG },
-            { "BILLA", Category.FoodBG },
-            { "SHELL", Category.GasBG },
-            { "LUKOIL", Category.GasBG },
-            { " OMV ", Category.GasBG },
-            { "LADA GROUP", Category.GasBG },
-            { "ZOO", Category.CatsBG },
-            { "ML.1 AKVADIZAYN", Category.CatsBG},
-            { "#DM ", Category.HomeItemsBG },
-            { "NETFLIX", Category.NetflixBG },
-            { "Spotify", Category.SpotifyBG },
-            { "Revolut", Category.ToDelete },
-            { "Период.плащ.", Category.ToDelete },
-            { "Получен кредитен превод", Category.ToDelete},
-            { "FANTASTICO", Category.FoodBG },
-            { "KINO ARENA", Category.FoodBG },
-            { "SITI STANDART", Category.FacilityBG },
-            { "TOPLOFIKATSIA SOFIA", Category.ToploBG},
-            { "KASHTATA NA DZHIKOV", Category.RestaurantBG},
-            { "RESTAURANT TOZI ONZI", Category.RestaurantBG},
-            { "FABRIKA DAGA", Category.RestaurantBG},
-            { "KITCHEN SI", Category.RestaurantBG},
-            { "MEDEYA MLADOST", Category.ChildBG},
-            { "APTEKA SOFARMACY", Category.ChildBG},
-            { "APTEKA MIRABEL", Category.ChildBG},
-            { "DKTS VITA", Category.ChildBG},
-            { "SOFARMASI", Category.ChildBG},
-            { "MDL CIBALAB", Category.ChildBG},
-            { "SOPHARMACY", Category.ChildBG},
-            { "HEPI DOSTAVKA", Category.RestaurantBG},
-            { "SOFIISKA VODA", Category.WaterBG},
-            { "RESTAURANT DOBREVSKI", Category.RestaurantBG},
-            { "PURLENKITE", Category.RestaurantBG},
-            { "NASLADA MLADOST", Category.FoodBG }
-        };
-
         private Dictionary<string, string> payseraMap = new Dictionary<string, string>()
         {
             { "Такса", Category.BankTaxBG },
@@ -170,6 +129,12 @@ namespace expenses_parser
             { "KASA 1", Category.ChildBG },
             { "EDIS KETARING", Category.RestaurantBG },
             { "EPIC FOODS", Category.RestaurantBG },
+            { "GOOGLE PLAY", Category.SpotifyBG },
+            { "Етажна Собственост Младост 4", Category.FacilityBG },
+            { "PAVILION GO GRILL", Category.RestaurantBG },
+            { "СКАЙ КЕПИТЪЛ", Category.RentBG },
+            { "Pluvane s bebe", Category.ChildBG },
+            { "MAVRONI", Category.RestaurantBG },
         };
 
         private Dictionary<string, string> revolutMap = new Dictionary<string, string>()
@@ -245,10 +210,6 @@ namespace expenses_parser
         {
             switch (this.type)
             {
-                case Type.Personal:
-                    return this.personalMap;
-                case Type.Common:
-                    return this.commonMap;
                 case Type.Revolut:
                     return this.revolutMap;
                 case Type.SpendingTraker:

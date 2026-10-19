@@ -18,10 +18,6 @@ namespace expenses_parser
             IParser parser = null;
             switch (parseType)
             {
-                case Type.Personal:
-                case Type.Common:
-                    parser = new BankStatementParser(categoryChooser);
-                    break;
                 case Type.Revolut:
                     parser = new RevolutStatementParser(categoryChooser);
                     break;
