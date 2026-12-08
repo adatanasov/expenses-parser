@@ -135,6 +135,9 @@ namespace expenses_parser
             { "СКАЙ КЕПИТЪЛ", Category.RentBG },
             { "Pluvane s bebe", Category.ChildBG },
             { "MAVRONI", Category.RestaurantBG },
+            { "DECATHLON", Category.ChildBG },
+            { "sinsay", Category.ChildBG },
+            { "BRATYA HLEBARI", Category.ChildBG },
         };
 
         private Dictionary<string, string> revolutMap = new Dictionary<string, string>()
